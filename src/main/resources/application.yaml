@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: examplee
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/education
+    username: education
+    password: education
+    driver-class-name: org.postgresql.Driver
+
